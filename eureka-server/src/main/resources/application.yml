@@ -1,0 +1,18 @@
+management:
+  endpoints:
+    web:
+      exposure:
+        include: '*'
+eureka:
+  client:
+    fetch-registry: 'false'
+    register-with-eureka: 'false'
+  instance:
+    hostname: localhost
+spring:
+  application:
+    name: eureka-server
+server:
+  port: '8761'
+  ssl:
+    enabled: 'false'
